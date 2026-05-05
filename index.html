@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Runner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Market Runner</h1>
+      <p>Buy low, sell high, and survive random market chaos.</p>
+    </header>
+
+    <section class="status card" id="status"></section>
+
+    <section class="card">
+      <h2>Current Market</h2>
+      <div id="locationLabel"></div>
+      <div id="market" class="market-grid"></div>
+    </section>
+
+    <section class="actions card">
+      <h2>Travel</h2>
+      <div id="travelButtons" class="btn-row"></div>
+      <p class="hint">Travel ends the day and refreshes prices/availability.</p>
+    </section>
+
+    <section class="event card" id="eventPanel" hidden>
+      <h2>Event</h2>
+      <p id="eventText"></p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
